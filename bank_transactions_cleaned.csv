@@ -1,0 +1,12 @@
+Transaction_ID,Customer_ID,Account_Number,Account_Type,Branch_ID,Branch_Name,Transaction_Type,Transaction_Amount,Currency,Transaction_Date,Balance_Before,Balance_After,Transaction_Status,Channel,Source_Branch_File,Upload_Date
+TXN001,CUST101,ACC1001,Savings,BK001,Kigali Branch,Deposit,250000.0,RWF,2024-01-15,500000,750000.0,Success,Mobile,Kigali_Jan.csv,2024-01-22
+TXN003,CUST103,ACC1003,Savings,BK001,Kigali Branch,Transfer,150000.0,RWF,2024-01-17,450000,300000.0,Success,Online,Kigali_Jan.csv,2024-01-22
+TXN005,CUST105,ACC1005,Fixed Deposit,BK001,Kigali Branch,Payment,50000.0,USD,2024-01-19,100000,50000.0,Failed,Mobile,Kigali_Jan.csv,2024-01-22
+TXN007,CUST107,ACC1007,Current,BK001,Kigali Branch,Withdrawal,180000.0,RWF,2024-01-21,280000,100000.0,Success,Teller,Kigali_Jan.csv,2024-01-22
+TXN101,CUST201,ACC2001,Savings,BK002,Huye Branch,Deposit,180000.0,RWF,2024-01-16,400000,580000.0,Success,Atm,Huye_Jan.csv,2024-01-22
+TXN102,CUST202,ACC2002,Current,BK002,Huye Branch,Withdrawal,90000.0,RWF,,250000,160000.0,Success,Teller,Huye_Jan.csv,2024-01-22
+TXN105,CUST205,ACC2005,Fixed Deposit,BK002,Huye Branch,Deposit,320000.0,RWF,,600000,920000.0,Success,Teller,Huye_Jan.csv,2024-01-22
+TXN106,CUST206,ACC2006,Savings,BK002,Huye Branch,Payment,45000.0,RWF,2024-01-20,120000,75000.0,Failed,Mobile,Huye_Jan.csv,2024-01-22
+TXN201,CUST301,ACC3001,Savings,BK003,Rubavu Branch,Deposit,220000.0,RWF,2024-01-14,350000,570000.0,Success,Mobile,Rubavu_Jan.csv,2024-01-22
+TXN203,CUST303,ACC3003,Savings,BK003,Rubavu Branch,Transfer,75000.0,RWF,2024-01-16,280000,205000.0,Success,Online,Rubavu_Jan.csv,2024-01-22
+TXN204,CUST304,ACC3004,Current,BK003,Rubavu Branch,Deposit,165000.0,RWF,,310000,475000.0,Success,Teller,Rubavu_Jan.csv,2024-01-22
